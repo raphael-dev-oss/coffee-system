@@ -1,0 +1,5 @@
+Latte,80
+Espresso,79
+Caramel Latte,90
+Americano,90
+Macchiato,20

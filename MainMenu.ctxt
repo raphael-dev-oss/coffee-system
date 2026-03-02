@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=MainMenu
+comment1.params=g
+comment1.target=void\ paintComponent(java.awt.Graphics)
+comment2.params=
+comment2.target=MainMenu()
+comment3.params=e
+comment3.target=void\ mouseEntered(java.awt.event.MouseEvent)
+comment4.params=e
+comment4.target=void\ mouseExited(java.awt.event.MouseEvent)
+comment5.params=e
+comment5.target=void\ mouseEntered(java.awt.event.MouseEvent)
+comment6.params=e
+comment6.target=void\ mouseExited(java.awt.event.MouseEvent)
+comment7.params=args
+comment7.target=void\ main(java.lang.String[])
+numComments=8

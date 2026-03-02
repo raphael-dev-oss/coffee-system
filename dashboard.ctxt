@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=dashboard
+comment1.params=g
+comment1.target=void\ paintComponent(java.awt.Graphics)
+comment2.params=adminNum
+comment2.target=dashboard(int)
+comment3.params=g
+comment3.target=void\ paintComponent(java.awt.Graphics)
+comment4.params=g
+comment4.target=void\ paintComponent(java.awt.Graphics)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6
